@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Sanjan M — Full Stack Developer Portfolio. Specializing in MERN stack, AI-powered applications, and modern web development.">
+    <meta name="keywords" content="Sanjan M, Full Stack Developer, MERN, React, Node.js, Portfolio">
+    <meta property="og:title" content="Sanjan M | Full Stack Developer">
+    <meta property="og:description"
+        content="Full Stack Developer specializing in building exceptional digital experiences.">
+    <meta property="og:type" content="website">
+    <title>Sanjan M | Full Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Particle Canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>SM<span class="logo-bracket"> /&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <p class="hero-greeting animate-reveal">Hello, I'm</p>
+            <h1 class="hero-name animate-reveal delay-1">Sanjan M</h1>
+            <div class="hero-title-wrapper animate-reveal delay-2">
+                <span class="hero-title-prefix">I build </span>
+                <span class="typed-text" id="typedText"></span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="hero-description animate-reveal delay-3">
+                Full Stack Developer passionate about crafting AI-powered applications
+                and scalable web solutions. Currently based in Bangalore, India.
+            </p>
+            <div class="hero-cta animate-reveal delay-4">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View My Work</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <span>Get In Touch</span>
+                </a>
+            </div>
+            <div class="hero-socials animate-reveal delay-4">
+                <a href="https://github.com/Sanjan265" target="_blank" rel="noopener" class="social-link"
+                    aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:msanjan265@gmail.com" class="social-link" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title animate-reveal">
+                <span class="section-number">01.</span> About Me
+            </h2>
+            <div class="about-grid">
+                <div class="about-text animate-reveal delay-1">
+                    <p>
+                        I'm a <strong>Full Stack Developer</strong> with a Bachelor's degree in
+                        Electronics and Communication Engineering from Cambridge Institute of Technology,
+                        Bangalore. I specialize in building modern web applications using the
+                        <strong>MERN stack</strong> and have a strong interest in integrating
+                        <strong>AI/ML capabilities</strong> into real-world products.
+                    </p>
+                    <p>
+                        From automating meeting workflows with AI-powered transcription to building
+                        real-time stock sentiment analysis dashboards, I love tackling complex problems
+                        and turning them into elegant, user-friendly solutions.
+                    </p>
+                    <p>
+                        When I'm not coding, I'm exploring new technologies, contributing to open-source,
+                        or diving into system design concepts.
+                    </p>
+                </div>
+                <div class="about-details animate-reveal delay-2">
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <span class="detail-label">Location</span>
+                            <span class="detail-value">Bangalore, India</span>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div>
+                            <span class="detail-label">Degree</span>
+                            <span class="detail-value">B.E. in ECE</span>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-certificate"></i></div>
+                        <div>
+                            <span class="detail-label">Certifications</span>
+                            <span class="detail-value">MERN, DSA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <h2 class="section-title animate-reveal">
+                <span class="section-number">02.</span> Skills & Technologies
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category animate-reveal delay-1">
+                    <div class="skill-category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
+                        <span class="skill-tag"><i class="fab fa-js-square"></i> JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-reveal delay-2">
+                    <div class="skill-category-header">
+                        <i class="fas fa-layer-group"></i>
+                        <h3>Frameworks & Libraries</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fab fa-react"></i> ReactJS</span>
+                        <span class="skill-tag"><i class="fab fa-node-js"></i> ExpressJS</span>
+                        <span class="skill-tag"><i class="fab fa-node-js"></i> NodeJS</span>
+                        <span class="skill-tag"><i class="fas fa-tools"></i> Redux Toolkit</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-reveal delay-3">
+                    <div class="skill-category-header">
+                        <i class="fas fa-wrench"></i>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+                        <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+                        <span class="skill-tag"><i class="fab fa-npm"></i> npm</span>
+                        <span class="skill-tag"><i class="fab fa-docker"></i> Docker</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-reveal delay-4">
+                    <div class="skill-category-header">
+                        <i class="fas fa-database"></i>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
+                        <span class="skill-tag"><i class="fas fa-leaf"></i> MongoDB</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title animate-reveal">
+                <span class="section-number">03.</span> Featured Projects
+            </h2>
+            <div class="projects-grid">
+                <!-- Project 1: AI Meeting Assistant -->
+                <div class="project-card animate-reveal delay-1">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-microphone-alt"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Sanjan265" target="_blank" rel="noopener"
+                                aria-label="GitHub Repository">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" target="_blank" rel="noopener" aria-label="Live Demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">AI Meeting Assistant</h3>
+                    <p class="project-description">
+                        Full-stack AI-powered web application that automates meeting transcription,
+                        summarization, and action item extraction. Built with a scalable REST API,
+                        LLM integration via Groq SDK, and a responsive React frontend deployed on Vercel.
+                    </p>
+                    <ul class="project-features">
+                        <li>Automated meeting transcription using Google's Speech-to-Text</li>
+                        <li>Context-aware summaries and action item extraction via LLMs</li>
+                        <li>REST API with Redis middleware and MongoDB persistence</li>
+                        <li>Responsive React (Vite) frontend on Vercel</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>MongoDB</span>
+                        <span>Groq SDK</span>
+                        <span>Redis</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: StockPulse -->
+                <div class="project-card animate-reveal delay-2">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Sanjan265" target="_blank" rel="noopener"
+                                aria-label="GitHub Repository">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" target="_blank" rel="noopener" aria-label="Live Demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">StockPulse</h3>
+                    <p class="project-description">
+                        Real-time stock sentiment analysis dashboard that combines Reddit social media
+                        sentiment with 5-day historical stock data to predict short-term market movements.
+                        Features NLP-based analysis and interactive Chart.js visualizations.
+                    </p>
+                    <ul class="project-features">
+                        <li>NLP sentiment analysis pipeline using NLTK's VADER lexicon</li>
+                        <li>Automated financial time-series ingestion via yfinance</li>
+                        <li>Interactive data visualizations with Chart.js</li>
+                        <li>RESTful API backend using FastAPI and Uvicorn</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>NLTK</span>
+                        <span>Chart.js</span>
+                        <span>JavaScript</span>
+                        <span>yfinance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+        <div class="container">
+            <h2 class="section-title animate-reveal">
+                <span class="section-number">04.</span> Work Experience
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item animate-reveal delay-1">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-line"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-title">Junior Engineer — Internship</h3>
+                                <p class="timeline-company">
+                                    <i class="fas fa-building"></i> Cambrian Incubator Pvt. Ltd
+                                </p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date">
+                                    <i class="fas fa-calendar-alt"></i> Sep 2024 — Dec 2025
+                                </span>
+                                <span class="timeline-location">
+                                    <i class="fas fa-map-marker-alt"></i> Bangalore, IN
+                                </span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Developed and contributed to a real-world engineering project as part of a structured
+                                internship program</li>
+                            <li>Presented project work in the form of a research paper and poster, demonstrating
+                                technical communication skills</li>
+                            <li>Drafted a comprehensive Project Report showcasing innovation and proprietary development
+                            </li>
+                            <li>Gained hands-on experience in project development, problem-solving, and professional
+                                engineering practices</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <div class="container">
+            <h2 class="section-title animate-reveal">
+                <span class="section-number">05.</span> Education
+            </h2>
+            <div class="education-grid">
+                <div class="education-card animate-reveal delay-1">
+                    <div class="education-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="education-info">
+                        <h3>Cambridge Institute of Technology</h3>
+                        <p class="education-degree">Bachelor of Electronics and Communication Engineering</p>
+                        <div class="education-meta">
+                            <span><i class="fas fa-calendar-alt"></i> Graduated May 2025</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Bangalore, IN</span>
+                        </div>
+                        <div class="education-score">
+                            <span class="score-badge">CGPA: 7.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-card animate-reveal delay-2">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-info">
+                        <h3>Siddaganga PU Science College</h3>
+                        <p class="education-degree">2nd PUC — Karnataka State Board (KSEEB)</p>
+                        <div class="education-meta">
+                            <span><i class="fas fa-calendar-alt"></i> March 2021</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Bangalore, IN</span>
+                        </div>
+                        <div class="education-score">
+                            <span class="score-badge">83%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="certifications animate-reveal delay-3">
+                <h3 class="cert-title">
+                    <i class="fas fa-award"></i> Certifications
+                </h3>
+                <div class="cert-grid">
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i>
+                        <span>MERN Full Stack Development</span>
+                    </div>
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i>
+                        <span>Sigma</span>
+                    </div>
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i>
+                        <span>Alpha</span>
+                    </div>
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i>
+                        <span>DSA with Java</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <h2 class="section-title animate-reveal">
+                <span class="section-number">06.</span> Get In Touch
+            </h2>
+            <div class="contact-content animate-reveal delay-1">
+                <p class="contact-subtitle">
+                    I'm currently open to new opportunities and collaborations.
+                    Whether you have a project in mind or just want to say hi,
+                    my inbox is always open!
+                </p>
+                <div class="contact-cards">
+                    <a href="mailto:msanjan265@gmail.com" class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p>msanjan265@gmail.com</p>
+                    </a>
+                    <a href="tel:+919632810453" class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Phone</h4>
+                        <p>+91 9632810453</p>
+                    </a>
+                    <a href="https://github.com/Sanjan265" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h4>GitHub</h4>
+                        <p>github.com/Sanjan265</p>
+                    </a>
+                </div>
+                <a href="mailto:msanjan265@gmail.com" class="btn btn-primary btn-large">
+                    <span>Say Hello</span>
+                    <i class="fas fa-paper-plane"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>SM<span class="logo-bracket"> /&gt;</span>
+                </a>
+                <p class="footer-text">Designed & Built by Sanjan M</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/Sanjan265" target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:msanjan265@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
